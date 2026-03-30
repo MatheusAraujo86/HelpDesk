@@ -1,5 +1,5 @@
 import React from 'react';
-import { useUI } from '../../hooks/useUI';
+import { useUI } from '../../context/hooks.js';
 import { X, CheckCircle, AlertCircle, Info } from 'lucide-react';
 import './Toast.css';
 

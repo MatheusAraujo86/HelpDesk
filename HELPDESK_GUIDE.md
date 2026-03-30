@@ -7,18 +7,21 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 ### Telas Intermediárias (Base do Sistema)
 
 #### 1️⃣ **Login**
+
 - ✅ Autenticação com email e senha
 - ✅ Validação de credenciais
 - ✅ Mensagens de erro personalizadas
 - ✅ Dados de teste inclusos
 
 #### 2️⃣ **Dashboard**
+
 - ✅ Resumo geral de chamados (abertos, em andamento, resolvidos)
 - ✅ Gráficos interativos (Pizza e Barras)
 - ✅ Métricas em tempo real
 - ✅ Total de chamados
 
 #### 3️⃣ **Lista de Chamados**
+
 - ✅ Cards com informações do chamado
 - ✅ Filtros por status
 - ✅ Busca por texto
@@ -26,12 +29,14 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 - ✅ Ações (visualizar, deletar)
 
 #### 4️⃣ **Criar Chamado**
+
 - ✅ Formulário com título e descrição
 - ✅ Validação de campos
 - ✅ Botão de salvar
 - ✅ Redirecionamento automático
 
 #### 5️⃣ **Detalhes do Chamado**
+
 - ✅ Visualização completa do chamado
 - ✅ Modo edição inline
 - ✅ Alteração de status
@@ -39,6 +44,7 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 - ✅ Data de criação e atualização
 
 #### 6️⃣ **Editar Chamado**
+
 - ✅ Alterar status (Aberto, Em Andamento, Resolvido)
 - ✅ Editar descrição
 - ✅ Salvar alterações com confirmação
@@ -46,12 +52,14 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 ### Telas Avançadas (Profissionalismo)
 
 #### 7️⃣ **Perfil do Usuário**
+
 - ✅ Visualizar informações pessoais
 - ✅ Editar nome
 - ✅ Alterar senha (com validação)
 - ✅ Email e função exibidos
 
 #### 8️⃣ **Configurações**
+
 - ✅ Alternar tema (Claro/Escuro)
 - ✅ Preferências de notificações
 - ✅ Informações sobre o sistema
@@ -60,6 +68,7 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 ### Componentes Reutilizáveis
 
 #### 🎨 **Componentes Comuns**
+
 - ✅ **Modal**: Diálogos de confirmação
 - ✅ **Toast**: Notificações (sucesso, erro, info)
 - ✅ **Button**: Botões com variantes (primary, secondary, danger, success, ghost)
@@ -68,6 +77,7 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 - ✅ **ProtectedRoute**: Proteção de rotas
 
 #### 📐 **Componentes de Layout**
+
 - ✅ **Navbar**: Barra de navegação fixa
 - ✅ **Sidebar**: Menu lateral responsivo
 - ✅ **Layout**: Container principal
@@ -75,6 +85,7 @@ Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido
 ## 📊 Arquitetura
 
 ### Estrutura de Pastas
+
 ```
 src/
 ├── components/
@@ -112,6 +123,7 @@ src/
 ```
 
 ### State Management
+
 - **AuthContext**: Autenticação e usuário logado
 - **TicketContext**: Gerenciamento de chamados
 - **UIContext**: Tema, notificações e UI global
@@ -135,11 +147,13 @@ src/
 ## 🎯 Funcionalidades Técnicas
 
 ### Responsividade
+
 - ✅ Mobile First
 - ✅ Breakpoints em 640px, 768px, 1024px
 - ✅ Menu lateral colapsável
 
 ### UI/UX
+
 - ✅ Transições suaves
 - ✅ Hover effects
 - ✅ Loading states
@@ -148,6 +162,7 @@ src/
 - ✅ Feedback visual
 
 ### Performance
+
 - ✅ Code splitting com React Router
 - ✅ Lazy loading preparado
 - ✅ Otimização de renders
@@ -155,10 +170,12 @@ src/
 ## 🛠️ Instalação e Execução
 
 ### Requisitos
+
 - Node.js 16+
 - npm ou yarn
 
 ### Setup
+
 ```bash
 # Instalar dependências
 npm install

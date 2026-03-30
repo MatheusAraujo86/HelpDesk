@@ -1,8 +1,8 @@
 import React from 'react';
 import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
-import { useTicket } from '../../hooks/useTicket';
-import Card from '../../components/common/Card';
-import Loading from '../../components/common/Loading';
+import { useTicket } from "../context/hooks";
+import Card from '../components/common/Card.jsx';
+import Loading from '../components/common/Loading.jsx';
 import './Dashboard.css';
 
 const Dashboard = () => {

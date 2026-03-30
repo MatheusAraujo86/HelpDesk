@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Menu, LogOut, User, Settings } from 'lucide-react';
-import { useAuth } from '../../hooks/useAuth';
-import { useUI } from '../../hooks/useUI';
+import { useAuth } from '../../context/hooks.js';
+import { useUI } from '../../context/hooks.js';
 import './Navbar.css';
 
 const Navbar = () => {

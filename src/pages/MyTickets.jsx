@@ -1,7 +1,6 @@
 import React from 'react';
-import { useAuth } from '../../hooks/useAuth';
-import { useTicket } from '../../hooks/useTicket';
-import TicketsList from './TicketsList';
+import { useAuth, useTicket } from "../context/hooks";
+import TicketsList from './TicketsList.jsx';
 
 const MyTickets = () => {
   const { user } = useAuth();

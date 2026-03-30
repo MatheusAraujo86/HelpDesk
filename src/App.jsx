@@ -1,21 +1,21 @@
 import React from 'react';
 import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
-import { AuthProvider } from './context/AuthContext';
-import { TicketProvider } from './context/TicketContext';
-import { UIProvider } from './context/UIContext';
-import ProtectedRoute from './components/common/ProtectedRoute';
-import Layout from './components/layout/Layout';
-import Toast from './components/common/Toast';
+import { AuthProvider } from './context/AuthContext.jsx';
+import { TicketProvider } from './context/TicketContext.jsx';
+import { UIProvider } from './context/UIContext.jsx';
+import ProtectedRoute from './components/common/ProtectedRoute.jsx';
+import Layout from './components/layout/Layout.jsx';
+import Toast from './components/common/Toast.jsx';
 
 // Pages
-import Login from './pages/Login';
-import Dashboard from './pages/Dashboard';
-import TicketsList from './pages/TicketsList';
-import CreateTicket from './pages/CreateTicket';
-import TicketDetails from './pages/TicketDetails';
-import Profile from './pages/Profile';
-import Settings from './pages/Settings';
-import MyTickets from './pages/MyTickets';
+import Login from './pages/Login.jsx';
+import Dashboard from './pages/Dashboard.jsx';
+import TicketsList from './pages/TicketsList.jsx';
+import CreateTicket from './pages/CreateTicket.jsx';
+import TicketDetails from './pages/TicketDetails.jsx';
+import Profile from './pages/Profile.jsx';
+import Settings from './pages/Settings.jsx';
+import MyTickets from './pages/MyTickets.jsx';
 
 import './App.css';
 

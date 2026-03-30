@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { LayoutDashboard, Ticket, Settings, Users, LogOut } from 'lucide-react';
-import { useAuth } from '../../hooks/useAuth';
-import { useUI } from '../../hooks/useUI';
+import { useAuth } from '../../context/hooks.js';
+import { useUI } from '../../context/hooks.js';
 import './Sidebar.css';
 
 const Sidebar = () => {

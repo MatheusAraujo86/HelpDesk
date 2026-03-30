@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useAuth } from '../../hooks/useAuth';
-import { useUI } from '../../hooks/useUI';
-import Button from '../../components/common/Button';
+import { useAuth, useUI } from "../context/hooks";
+import Button from '../components/common/Button.jsx';
 import './Login.css';
 
 const Login = () => {

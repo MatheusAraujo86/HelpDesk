@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
-import { useAuth } from '../../hooks/useAuth';
-import { useUI } from '../../hooks/useUI';
-import Button from '../../components/common/Button';
-import Card from '../../components/common/Card';
+import { useAuth, useUI } from "../context/hooks";
+import Button from '../components/common/Button.jsx';
+import Card from '../components/common/Card.jsx';
 import './Profile.css';
 
 const Profile = () => {

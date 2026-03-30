@@ -1,6 +1,6 @@
 import React from 'react';
-import Navbar from './Navbar';
-import Sidebar from './Sidebar';
+import Navbar from './Navbar.jsx';
+import Sidebar from './Sidebar.jsx';
 import './Layout.css';
 
 const Layout = ({ children }) => {

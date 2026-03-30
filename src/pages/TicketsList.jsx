@@ -1,12 +1,11 @@
 import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Plus, Search, Filter, Trash2, Eye } from 'lucide-react';
-import { useTicket } from '../../hooks/useTicket';
-import { useUI } from '../../hooks/useUI';
-import Button from '../../components/common/Button';
-import Card from '../../components/common/Card';
-import Modal from '../../components/common/Modal';
-import Loading from '../../components/common/Loading';
+import { useTicket, useUI } from "../context/hooks";
+import Button from '../components/common/Button.jsx';
+import Card from '../components/common/Card.jsx';
+import Modal from '../components/common/Modal.jsx';
+import Loading from '../components/common/Loading.jsx';
 import './TicketsList.css';
 
 const TicketsList = () => {

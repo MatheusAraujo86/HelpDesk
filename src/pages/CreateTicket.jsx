@@ -1,10 +1,8 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { useTicket } from '../../hooks/useTicket';
-import { useUI } from '../../hooks/useUI';
-import { useAuth } from '../../hooks/useAuth';
-import Button from '../../components/common/Button';
-import Card from '../../components/common/Card';
+import { useTicket, useUI, useAuth } from "../context/hooks";
+import Button from '../components/common/Button.jsx';
+import Card from '../components/common/Card.jsx';
 import './CreateTicket.css';
 
 const CreateTicket = () => {

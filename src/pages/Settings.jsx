@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
-import { useUI } from '../../hooks/useUI';
-import Button from '../../components/common/Button';
-import Card from '../../components/common/Card';
+import { useUI } from "../context/hooks";
+import Button from '../components/common/Button.jsx';
+import Card from '../components/common/Card.jsx';
 import './Settings.css';
 
 const Settings = () => {
