@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Plus, Search, Filter, Trash2, Eye } from 'lucide-react';
 import { useTicket, useUI } from "../context/hooks";
+import { PRIORITY_OPTIONS, getPriorityLabel, getPriorityColor } from '../constants/priority.js';
 import Button from '../components/common/Button.jsx';
 import Card from '../components/common/Card.jsx';
 import Modal from '../components/common/Modal.jsx';
@@ -22,6 +23,10 @@ const TicketsList = () => {
 
   const handleFilterChange = (e) => {
     setFilters({ ...filters, status: e.target.value });
+  };
+
+  const handlePriorityFilterChange = (e) => {
+    setFilters({ ...filters, priority: e.target.value });
   };
 
   const handleDelete = () => {
@@ -88,6 +93,22 @@ const TicketsList = () => {
               <option value="resolved">Resolvidos</option>
             </select>
           </div>
+
+          <div className="filter-group">
+            <Filter className="filter-icon" />
+            <select 
+              value={filters.priority} 
+              onChange={handlePriorityFilterChange}
+              className="filter-select"
+            >
+              <option value="all">Todos os Níveis</option>
+              {PRIORITY_OPTIONS.map(option => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
 
         {filteredTickets.length === 0 ? (
@@ -100,9 +121,18 @@ const TicketsList = () => {
               <div key={ticket.id} className="ticket-card">
                 <div className="ticket-header">
                   <h3>{ticket.title}</h3>
-                  <span className={`ticket-status ${getStatusColor(ticket.status)}`}>
-                    {getStatusLabel(ticket.status)}
-                  </span>
+                  <div className="ticket-badges">
+                    <span className={`ticket-status ${getStatusColor(ticket.status)}`}>
+                      {getStatusLabel(ticket.status)}
+                    </span>
+                    <span 
+                      className="ticket-priority"
+                      style={{ backgroundColor: getPriorityColor(ticket.priority) }}
+                      title={`Urgência: ${getPriorityLabel(ticket.priority)}`}
+                    >
+                      {getPriorityLabel(ticket.priority)}
+                    </span>
+                  </div>
                 </div>
                 <p className="ticket-description">{ticket.description}</p>
                 <div className="ticket-footer">

@@ -1,12 +1,13 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { useTicket, useUI, useAuth } from "../context/hooks";
+import { PRIORITY_OPTIONS } from '../constants/priority.js';
 import Button from '../components/common/Button.jsx';
 import Card from '../components/common/Card.jsx';
 import './CreateTicket.css';
 
 const CreateTicket = () => {
-  const [formData, setFormData] = useState({ title: '', description: '' });
+  const [formData, setFormData] = useState({ title: '', description: '', priority: 'medium' });
   const [loading, setLoading] = useState(false);
   const { createTicket } = useTicket();
   const { addToast } = useUI();
@@ -71,6 +72,23 @@ const CreateTicket = () => {
               rows={6}
               disabled={loading}
             />
+          </div>
+
+          <div className="form-group">
+            <label htmlFor="priority">Nível de Urgência</label>
+            <select
+              id="priority"
+              name="priority"
+              value={formData.priority}
+              onChange={handleChange}
+              disabled={loading}
+            >
+              {PRIORITY_OPTIONS.map(option => (
+                <option key={option.value} value={option.value}>
+                  {option.label}
+                </option>
+              ))}
+            </select>
           </div>
 
           <div className="form-actions">

@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { ArrowLeft, Edit2 } from 'lucide-react';
 import { useTicket, useUI } from "../context/hooks";
+import { PRIORITY_OPTIONS, getPriorityLabel, getPriorityColor } from '../constants/priority.js';
 import Button from '../components/common/Button.jsx';
 import Card from '../components/common/Card.jsx';
 import Modal from '../components/common/Modal.jsx';
@@ -97,6 +98,31 @@ const TicketDetails = () => {
             ) : (
               <span className={`detail-status ${getStatusColor(formData.status)}`}>
                 {getStatusLabel(formData.status)}
+              </span>
+            )}
+          </div>
+
+          <div className="detail-field">
+            <label>Nível de Urgência</label>
+            {editMode ? (
+              <select 
+                name="priority" 
+                value={formData.priority || 'medium'} 
+                onChange={handleChange}
+                className="detail-input"
+              >
+                {PRIORITY_OPTIONS.map(option => (
+                  <option key={option.value} value={option.value}>
+                    {option.label}
+                  </option>
+                ))}
+              </select>
+            ) : (
+              <span 
+                className="detail-priority"
+                style={{ color: getPriorityColor(formData.priority) }}
+              >
+                {getPriorityLabel(formData.priority)}
               </span>
             )}
           </div>

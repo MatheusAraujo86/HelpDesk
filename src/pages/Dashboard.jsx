@@ -1,6 +1,7 @@
 import React from 'react';
 import { BarChart, Bar, PieChart, Pie, Cell, XAxis, YAxis, CartesianGrid, Tooltip, Legend, ResponsiveContainer } from 'recharts';
 import { useTicket } from "../context/hooks";
+import { PRIORITY_LEVELS, getPriorityLabel } from '../constants/priority.js';
 import Card from '../components/common/Card.jsx';
 import Loading from '../components/common/Loading.jsx';
 import './Dashboard.css';
@@ -17,10 +18,24 @@ const Dashboard = () => {
     total: tickets.length
   };
 
+  const priorityStats = {
+    low: tickets.filter(t => t.priority === 'low').length,
+    medium: tickets.filter(t => t.priority === 'medium').length,
+    high: tickets.filter(t => t.priority === 'high').length,
+    critical: tickets.filter(t => t.priority === 'critical').length
+  };
+
   const chartData = [
     { name: 'Abertos', value: stats.open, fill: '#ef4444' },
     { name: 'Em Andamento', value: stats.in_progress, fill: '#f59e0b' },
     { name: 'Resolvidos', value: stats.resolved, fill: '#10b981' }
+  ];
+
+  const priorityChartData = [
+    { name: getPriorityLabel('low'), value: priorityStats.low, fill: PRIORITY_LEVELS.low.color },
+    { name: getPriorityLabel('medium'), value: priorityStats.medium, fill: PRIORITY_LEVELS.medium.color },
+    { name: getPriorityLabel('high'), value: priorityStats.high, fill: PRIORITY_LEVELS.high.color },
+    { name: getPriorityLabel('critical'), value: priorityStats.critical, fill: PRIORITY_LEVELS.critical.color }
   ];
 
   const barData = [
@@ -63,6 +78,36 @@ const Dashboard = () => {
         </Card>
       </div>
 
+      <div className="dashboard-stats">
+        <h3 style={{ gridColumn: '1 / -1', marginTop: '20px', marginBottom: '10px' }}>Chamados por Urgência</h3>
+        <Card>
+          <div className="stat-card">
+            <div className="stat-label">Críticos</div>
+            <div className="stat-value" style={{ color: PRIORITY_LEVELS.critical.color }}>{priorityStats.critical}</div>
+          </div>
+        </Card>
+        
+        <Card>
+          <div className="stat-card">
+            <div className="stat-label">Altos</div>
+            <div className="stat-value" style={{ color: PRIORITY_LEVELS.high.color }}>{priorityStats.high}</div>
+          </div>
+        </Card>
+        
+        <Card>
+          <div className="stat-card">
+            <div className="stat-label">Médios</div>
+            <div className="stat-value" style={{ color: PRIORITY_LEVELS.medium.color }}>{priorityStats.medium}</div>
+          </div>
+        </Card>
+        
+        <Card>
+          <div className="stat-card">
+            <div className="stat-label">Baixos</div>
+            <div className="stat-value" style={{ color: PRIORITY_LEVELS.low.color }}>{priorityStats.low}</div>
+          </div>
+        </Card>
+
       <div className="dashboard-charts">
         <Card>
           <h3 className="chart-title">Distribuição de Chamados</h3>
@@ -97,6 +142,29 @@ const Dashboard = () => {
               <Tooltip />
               <Bar dataKey="quantidade" fill="#3b82f6" />
             </BarChart>
+          </ResponsiveContainer>
+        </Card>
+
+        <Card>
+          <h3 className="chart-title">Distribuição por Urgência</h3>
+          <ResponsiveContainer width="100%" height={300}>
+            <PieChart>
+              <Pie
+                data={priorityChartData}
+                cx="50%"
+                cy="50%"
+                labelLine={false}
+                label={({ name, value }) => `${name}: ${value}`}
+                outerRadius={100}
+                fill="#8884d8"
+                dataKey="value"
+              >
+                {priorityChartData.map((entry, index) => (
+                  <Cell key={`cell-${index}`} fill={entry.fill} />
+                ))}
+              </Pie>
+              <Tooltip />
+            </PieChart>
           </ResponsiveContainer>
         </Card>
       </div>
