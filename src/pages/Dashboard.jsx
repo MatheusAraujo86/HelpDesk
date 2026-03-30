@@ -107,6 +107,7 @@ const Dashboard = () => {
             <div className="stat-value" style={{ color: PRIORITY_LEVELS.low.color }}>{priorityStats.low}</div>
           </div>
         </Card>
+      </div>
 
       <div className="dashboard-charts">
         <Card>
