@@ -1,88 +1,88 @@
-# 🎫 Sistema HelpDesk - React + Vite
+#  Sistema HelpDesk - React + Vite
 
 Um sistema completo e profissional de gestão de chamados (tickets) desenvolvido com React e Vite.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 ### Telas Intermediárias (Base do Sistema)
 
-#### 1️⃣ **Login**
+#### 1️ **Login**
 
-- ✅ Autenticação com email e senha
-- ✅ Validação de credenciais
-- ✅ Mensagens de erro personalizadas
-- ✅ Dados de teste inclusos
+-  Autenticação com email e senha
+-  Validação de credenciais
+-  Mensagens de erro personalizadas
+-  Dados de teste inclusos
 
-#### 2️⃣ **Dashboard**
+#### 2️ **Dashboard**
 
-- ✅ Resumo geral de chamados (abertos, em andamento, resolvidos)
-- ✅ Gráficos interativos (Pizza e Barras)
-- ✅ Métricas em tempo real
-- ✅ Total de chamados
+-  Resumo geral de chamados (abertos, em andamento, resolvidos)
+-  Gráficos interativos (Pizza e Barras)
+-  Métricas em tempo real
+-  Total de chamados
 
-#### 3️⃣ **Lista de Chamados**
+#### 3️ **Lista de Chamados**
 
-- ✅ Cards com informações do chamado
-- ✅ Filtros por status
-- ✅ Busca por texto
-- ✅ Botão para novo chamado
-- ✅ Ações (visualizar, deletar)
+-  Cards com informações do chamado
+-  Filtros por status
+-  Busca por texto
+-  Botão para novo chamado
+-  Ações (visualizar, deletar)
 
-#### 4️⃣ **Criar Chamado**
+#### 4️ **Criar Chamado**
 
-- ✅ Formulário com título e descrição
-- ✅ Validação de campos
-- ✅ Botão de salvar
-- ✅ Redirecionamento automático
+-  Formulário com título e descrição
+-  Validação de campos
+-  Botão de salvar
+-  Redirecionamento automático
 
-#### 5️⃣ **Detalhes do Chamado**
+#### 5️ **Detalhes do Chamado**
 
-- ✅ Visualização completa do chamado
-- ✅ Modo edição inline
-- ✅ Alteração de status
-- ✅ Edição de descrição
-- ✅ Data de criação e atualização
+-  Visualização completa do chamado
+-  Modo edição inline
+-  Alteração de status
+-  Edição de descrição
+-  Data de criação e atualização
 
-#### 6️⃣ **Editar Chamado**
+#### 6️ **Editar Chamado**
 
-- ✅ Alterar status (Aberto, Em Andamento, Resolvido)
-- ✅ Editar descrição
-- ✅ Salvar alterações com confirmação
+-  Alterar status (Aberto, Em Andamento, Resolvido)
+-  Editar descrição
+-  Salvar alterações com confirmação
 
 ### Telas Avançadas (Profissionalismo)
 
-#### 7️⃣ **Perfil do Usuário**
+#### 7️ **Perfil do Usuário**
 
-- ✅ Visualizar informações pessoais
-- ✅ Editar nome
-- ✅ Alterar senha (com validação)
-- ✅ Email e função exibidos
+-  Visualizar informações pessoais
+-  Editar nome
+-  Alterar senha (com validação)
+-  Email e função exibidos
 
-#### 8️⃣ **Configurações**
+#### 8️ **Configurações**
 
-- ✅ Alternar tema (Claro/Escuro)
-- ✅ Preferências de notificações
-- ✅ Informações sobre o sistema
-- ✅ Salvamento de preferências
+-  Alternar tema (Claro/Escuro)
+-  Preferências de notificações
+-  Informações sobre o sistema
+-  Salvamento de preferências
 
 ### Componentes Reutilizáveis
 
-#### 🎨 **Componentes Comuns**
+####  **Componentes Comuns**
 
-- ✅ **Modal**: Diálogos de confirmação
-- ✅ **Toast**: Notificações (sucesso, erro, info)
-- ✅ **Button**: Botões com variantes (primary, secondary, danger, success, ghost)
-- ✅ **Card**: Containers estilizados
-- ✅ **Loading**: Spinner e skeleton screen
-- ✅ **ProtectedRoute**: Proteção de rotas
+-  **Modal**: Diálogos de confirmação
+-  **Toast**: Notificações (sucesso, erro, info)
+-  **Button**: Botões com variantes (primary, secondary, danger, success, ghost)
+-  **Card**: Containers estilizados
+-  **Loading**: Spinner e skeleton screen
+-  **ProtectedRoute**: Proteção de rotas
 
-#### 📐 **Componentes de Layout**
+####  **Componentes de Layout**
 
-- ✅ **Navbar**: Barra de navegação fixa
-- ✅ **Sidebar**: Menu lateral responsivo
-- ✅ **Layout**: Container principal
+-  **Navbar**: Barra de navegação fixa
+-  **Sidebar**: Menu lateral responsivo
+-  **Layout**: Container principal
 
-## 📊 Arquitetura
+##  Arquitetura
 
 ### Estrutura de Pastas
 
@@ -128,46 +128,46 @@ src/
 - **TicketContext**: Gerenciamento de chamados
 - **UIContext**: Tema, notificações e UI global
 
-## 🔐 Autenticação
+##  Autenticação
 
 ### Usuários de Teste
 
 ```
-📧 Admin:
-   Email: admin@helpdesk.com
-   Senha: admin123
-   Permissões: Acesso total
+Admin:
+Email: admin@helpdesk.com
+Senha: admin123
+Permissões: Acesso total
 
-👤 Usuário:
-   Email: user@helpdesk.com
-   Senha: user123
-   Permissões: Visualizar seus chamados
+Usuário:
+Email: user@helpdesk.com
+Senha: user123
+Permissões: Visualizar seus chamados
 ```
 
-## 🎯 Funcionalidades Técnicas
+##  Funcionalidades Técnicas
 
 ### Responsividade
 
-- ✅ Mobile First
-- ✅ Breakpoints em 640px, 768px, 1024px
-- ✅ Menu lateral colapsável
+-  Mobile First
+-  Breakpoints em 640px, 768px, 1024px
+-  Menu lateral colapsável
 
 ### UI/UX
 
-- ✅ Transições suaves
-- ✅ Hover effects
-- ✅ Loading states
-- ✅ Notificações toast
-- ✅ Confirmações modais
-- ✅ Feedback visual
+-  Transições suaves
+-  Hover effects
+-  Loading states
+-  Notificações toast
+-  Confirmações modais
+-  Feedback visual
 
 ### Performance
 
-- ✅ Code splitting com React Router
-- ✅ Lazy loading preparado
-- ✅ Otimização de renders
+-  Code splitting com React Router
+-  Lazy loading preparado
+-  Otimização de renders
 
-## 🛠️ Instalação e Execução
+##  Instalação e Execução
 
 ### Requisitos
 
@@ -190,7 +190,7 @@ npm build
 npm preview
 ```
 
-## 📚 Dependências Principais
+##  Dependências Principais
 
 ```json
 {
@@ -203,7 +203,7 @@ npm preview
 }
 ```
 
-## 🎨 Paleta de Cores
+##  Paleta de Cores
 
 - **Primária**: #3b82f6 (Azul)
 - **Sucesso**: #10b981 (Verde)
@@ -212,7 +212,7 @@ npm preview
 - **Background**: #f9fafb
 - **Texto**: #1f2937
 
-## 📝 Próximos Passos (Integrações)
+##  Próximos Passos (Integrações)
 
 1. **Backend API**
    - Integrar com API REST
@@ -231,10 +231,10 @@ npm preview
    - Exportar relatórios (PDF)
    - Multi-idioma
 
-## 📄 Licença
+##  Licença
 
 MIT
 
 ---
 
-**Desenvolvido com ❤️ usando React + Vite**
+
